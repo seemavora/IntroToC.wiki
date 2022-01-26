@@ -1,5 +1,5 @@
 ## 1.1 Getting Started
-# Running your first program:
+### Running your first program:
 1. Create a file name hello.cc
 `#import <stdio.h>
 
@@ -17,6 +17,9 @@ int main(){
 
 
 
-# Rules about the **main** function
+### Rules about the **main** function
 * Every program in C must have a main function
-* Main will usually call other functions to help perofrm its job
+* Main will usually call other functions to help perform its job
+
+### Data Types
+- char, int, float, long, double: precision floating point 
