@@ -23,3 +23,19 @@ int main(){
 
 ### Data Types
 - char, int, float, long, double: precision floating point 
+
+### Arguments
+`printf("%d\t%d\n", fahr, celsius)`
+> A statement like this allows for 2 integers to be printed separated by a tab and followed by a new line. 
+* %d : print as a decimal integer
+* %6d print as a decimal integer, at least 6 characters wide
+* %f print as a float
+* %6f print as a floating point, at least 6 characters wise
+* %.2f print as a floating point, 2 characters after decimal point
+* %6.2f print as floating point, 6 wide, 2 after decimal point
+
+
+### Constants
+Constants are defined by the `#define` statement. Constants are typically in all CAPS. 
+
+
