@@ -59,5 +59,13 @@ Symbolic constants are defined by the `#define` statement. Constants are typical
 declaration statements
 }`
 * functions can appear in any order, and functions can't be split between files
+* function prototype: in C you need to declare the functions -> and that declaration much match the actual u function 
+
+## External Variables and Scope
+* The variables in main are private or local to main, since they are declared in main, no other function has access
+>>> these are local variables or automatic variables
+* external variables can be used amongst various functions, they retain their values even after the functions that set them have returned
+* external variables must be defined exactly once, outside of the function
+
 
 
