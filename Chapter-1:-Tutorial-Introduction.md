@@ -1,4 +1,4 @@
-## 1.1 Getting Started
+## Getting Started
 ### Running your first program:
 1. Create a file name hello.cc
 `#import <stdio.h>
@@ -35,7 +35,11 @@ int main(){
 * %6.2f print as floating point, 6 wide, 2 after decimal point
 
 
-### Constants
-Constants are defined by the `#define` statement. Constants are typically in all CAPS. 
+### Symbolic Constants
+Symbolic constants are defined by the `#define` statement. Constants are typically in all CAPS. 
 
-
+## Character Input and Output
+* **Text stream**: sequence of characters divided into lines; each line consists of zero or more characters followed by a newline character
+* `c = getchar();` -> reads the next input character from a text stream and returns that as its value
+* `putchar(c); prints the contents of the integers variable c as a character get
+* `EOF` is an integer defined in <stdio.h>, but the specific numeric value doesn't matter -> just can't be the same as char val
