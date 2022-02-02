@@ -52,6 +52,6 @@ Symbolic constants are defined by the `#define` statement. Constants are typical
 >> 'A' is a character constant = ASCII value of 65. 
 
 ## Arrays 
-
+* `int ndigit[10];` initializes a array of 10 integers
 
 
