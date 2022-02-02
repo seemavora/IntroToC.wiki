@@ -43,3 +43,15 @@ Symbolic constants are defined by the `#define` statement. Constants are typical
 * `c = getchar();` -> reads the next input character from a text stream and returns that as its value
 * `putchar(c); prints the contents of the integers variable c as a character get
 * `EOF` is an integer defined in <stdio.h>, but the specific numeric value doesn't matter -> just can't be the same as char val
+ >> To signal EOF: press Ctrl D [More information regarding EOTL here. ](https://stackoverflow.com/questions/10720821/im-trying-to-understand-getchar-eof#:~:text=getchar()%20is%20a%20function,(i.e.%2C%20a%20file).)
+
+### Key Notes 
+> `==` in C is the same as is "is equal to", typically used when other programming languages use `=`
+
+> ' ' (single quotes): represent an integer value equal to the numerical value of a character 
+>> 'A' is a character constant = ASCII value of 65. 
+
+## Arrays 
+
+
+
