@@ -54,4 +54,10 @@ Symbolic constants are defined by the `#define` statement. Constants are typical
 ## Arrays 
 * `int ndigit[10];` initializes a array of 10 integers
 
+## Functions
+`return-type function-name(parameter declarations (if needed)){
+declaration statements
+}`
+* functions can appear in any order, and functions can't be split between files
+
 
