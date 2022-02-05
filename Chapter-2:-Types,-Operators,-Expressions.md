@@ -9,5 +9,6 @@
 * double -> double-precision floating point
 * quantifiers can be applied to these basic types
 >> short and long for integers
+
 >> signed or unsigned can be used for char or integer
 
