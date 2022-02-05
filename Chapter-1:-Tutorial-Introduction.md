@@ -66,6 +66,6 @@ declaration statements
 >>> these are local variables or automatic variables
 * external variables can be used amongst various functions, they retain their values even after the functions that set them have returned
 * external variables must be defined exactly once, outside of the function
-
+* use keyword `extern` in order to use a external variable, for example `exter char x` 
 
 
