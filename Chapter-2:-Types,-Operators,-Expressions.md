@@ -14,3 +14,12 @@
 
 ## Constants
 * character constant: is an integer written as one character within single quotes, such as. `'x'`
+* value of a character constant is numeric value of the character in the machine's character set
+* `\0` represents null character
+* string constant: sequence of zero or more characters surrounded by double quotes
+>> string constant is an array of characters, and the internal representation has a null character at the end of the string
+
+>> `"x"` is not the same as `'x'`
+* enumeration constant: list of constant integer values, `enum boolean {NO, YES}`, by default the first has value of 0, then 1, then 2, unless explicitly stated like `enum months = {JAN = 1, FEB, MAR}`
+
+* constant expression: only involves constants, evaluated during compilation rather than runtime
