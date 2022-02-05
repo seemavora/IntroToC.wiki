@@ -12,3 +12,5 @@
 
 >> signed or unsigned can be used for char or integer
 
+## Constants
+* character constant: is an integer written as one character within single quotes, such as. `'x'`
