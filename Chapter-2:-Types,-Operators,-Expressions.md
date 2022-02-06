@@ -23,3 +23,9 @@
 * enumeration constant: list of constant integer values, `enum boolean {NO, YES}`, by default the first has value of 0, then 1, then 2, unless explicitly stated like `enum months = {JAN = 1, FEB, MAR}`
 
 * constant expression: only involves constants, evaluated during compilation rather than runtime
+
+## Taking Command Line Arguments 
+* In the function taking in the requirements add the parameters `int main (int argc, char*argc[])`
+* arg c is the number of parameters that are in the argument (by default there is 1 argument which is the file that is running)
+* char *argv[] holds the argument(s)
+* see the takingInput.c file for the basics of the code 
