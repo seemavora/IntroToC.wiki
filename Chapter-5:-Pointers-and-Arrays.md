@@ -20,6 +20,7 @@ Pointer arguments enable a function to access and change objects in the function
 * In C, pointers and arrays share a strong relationship
 * array subscripting can be done with pointers -> pointers will be generally faster 
 * ` int *pa
+
 pa = &a[0];` 
 
 
