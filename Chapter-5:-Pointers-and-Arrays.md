@@ -19,8 +19,10 @@ Pointer arguments enable a function to access and change objects in the function
 ## Pointers and Arrays
 * In C, pointers and arrays share a strong relationship
 * array subscripting can be done with pointers -> pointers will be generally faster 
-* ` int *pa
-
-pa = &a[0];` 
+* ` int *pa' :initializes a pointer to an integer
+> `pa = &a[0];` : sets pa to point to an element 0 of a, and pa contains the address of a[0]
+> `x = pa` copies the contents of a[0] into x -> 
+> if pa points to a particular element of the array -> by definition pa+1 POINTS to the next element. 
+>> thus if pa points to a[0], *(pa+1) refers to the contents of a[1], 
 
 
